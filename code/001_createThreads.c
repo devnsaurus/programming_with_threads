@@ -40,7 +40,7 @@ int main()
     //we can avoid this and wait for fn1 to stop by using pthread_join
 
     pthread_join(newthread, NULL);
-    //now the program waits for newthread to finish which is for fn1 
+    //now the program waits for 'newthread' to finish which is for fn1 
 
 
     
